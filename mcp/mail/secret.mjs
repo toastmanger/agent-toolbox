@@ -9,8 +9,17 @@ export const SERVICE = "agent-toolbox-mail";
 const b64 = (s) => Buffer.from(s, "utf8").toString("base64");
 const unb64 = (s) => Buffer.from(s.trim(), "base64").toString("utf8");
 
+// Windows PowerShell 5.1 by full path and with its own modules only. Agents often run under PowerShell 7
+// (Codex ships one inside the app) and pass PSModulePath on; 5.1 then loads 7's Microsoft.PowerShell.Security
+// and ConvertTo-SecureString fails.
 function powershell(script, input) {
-  return spawnSync("powershell.exe", ["-NoProfile", "-NonInteractive", "-Command", script], { input, encoding: "utf8", windowsHide: true });
+  const root = process.env.SystemRoot || "C:\\Windows";
+  const exe = root + "\\System32\\WindowsPowerShell\\v1.0\\powershell.exe";
+  const env = { ...process.env, PSModulePath: root + "\\System32\\WindowsPowerShell\\v1.0\\Modules" };
+  const run = () => spawnSync(exe, ["-NoProfile", "-NonInteractive", "-Command", script], { input, encoding: "utf8", windowsHide: true, env, timeout: 30000 });
+  // one retry: a cold start right after login, or an antivirus check of the first launch, can fail once
+  const r = run();
+  return r.status === 0 && r.stdout.trim() ? r : run();
 }
 
 /** Encrypt and store. Returns the line to keep in the settings file on Windows, or null elsewhere. */

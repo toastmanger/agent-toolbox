@@ -28,7 +28,7 @@ description: Подключить почту (IMAP, по желанию и от�
    - Windows: предложи `winget install OpenJS.NodeJS.LTS` и спроси разрешения;
    - macOS: `brew install node` или установщик с https://nodejs.org.
 
-   Найди полный путь к node (`where.exe node` в Windows, `which node` в macOS и Linux): он понадобится дальше.
+   Найди полный путь к node (`where.exe node` в Windows, `which node` в macOS и Linux): он понадобится дальше. Если нашёлся только node, встроенный в приложение агента (путь внутри `WindowsApps` или папки приложения), предложи поставить Node LTS: путь встроенного меняется при обновлении приложения, и почта отключится. Если человек не хочет ставить, бери встроенный и предупреди: после обновления агента почту нужно подключить заново той же фразой.
 
 3. **Коннектор** — в папку `agent-toolbox` в домашней папке пользователя (`$HOME/agent-toolbox`, в Windows `%USERPROFILE%\agent-toolbox`). Дальше эта папка — `<папка>`.
    - Есть git: `git clone https://github.com/toastmanger/agent-toolbox <папка>`. Если папка уже есть, выполни в ней `git pull`.

@@ -7,7 +7,7 @@
 //   MAIL_LOGIN       full address
 //   MAIL_IMAP_PORT   993 by default
 //   MAIL_IMAP_TLS    tls (default) | starttls | none (none only for localhost)
-//   MAIL_TOOLS       read | organize (default: folders, moves, Trash, drafts) | send (organize + sending)
+//   MAIL_TOOLS       read (default) | organize (folders, moves, Trash, drafts) | send (organize + sending)
 //   MAIL_SMTP_SERVER, MAIL_SMTP_PORT (465), MAIL_SMTP_TLS (tls for 465, else starttls) — needed for send
 //   MAIL_ALLOWED_RECIPIENTS  optional: addresses or @domains, comma separated; others are refused
 //   MAIL_SEND_LIMIT  messages per run, 20 by default
@@ -32,7 +32,7 @@ function loadConfig() {
     }
   }
   const get = (key, fallback) => process.env[key] || file[key] || fallback;
-  const tools = get("MAIL_TOOLS", "organize").toLowerCase();
+  const tools = get("MAIL_TOOLS", "read").toLowerCase();
   const cfg = { host: get("MAIL_SERVER"), port: Number(get("MAIL_IMAP_PORT", "993")), tls: get("MAIL_IMAP_TLS", "tls"), user: get("MAIL_LOGIN"), tools: tools === "all" ? "organize" : tools };
   if (!["read", "organize", "send"].includes(cfg.tools)) throw new Error("MAIL_TOOLS: read, organize или send");
   if (!cfg.host || !cfg.user) throw new Error("MAIL_SERVER and MAIL_LOGIN are required (file in MAIL_ENV_FILE)");

@@ -16,8 +16,8 @@
 
 | Уровень (`MAIL_TOOLS`) | Инструменты |
 |---|---|
-| `read` | `list_folders`, `list_messages`, `search_messages`, `read_message` — папки, список, поиск, чтение; ничего не помечается прочитанным |
-| `organize` (по умолчанию) | ещё `create_folder`, `move_messages`, `move_to_trash`, `save_draft` — папки, перенос, «Корзина» вместо удаления, черновики |
+| `read` (по умолчанию) | `list_folders`, `list_messages`, `search_messages`, `read_message` — папки, список, поиск, чтение; ничего не помечается прочитанным |
+| `organize` | ещё `create_folder`, `move_messages`, `move_to_trash`, `save_draft` — папки, перенос, «Корзина» вместо удаления, черновики |
 | `send` | ещё `send_message` — отправка, в том числе ответ в той же переписке |
 
 ## Безопасность
