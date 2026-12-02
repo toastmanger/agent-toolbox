@@ -40,6 +40,7 @@
 - `set-password.mjs --env <файл>` — ввести пароль, сохранить его в системе и проверить вход.
 - `secret.mjs` — как пароль хранится в Windows, macOS и Linux.
 - `check.mjs` — проверить вход без агента: папки и число писем, без отправителей и тем.
+- `add-rule.mjs <файл правил>` — добавить в `AGENTS.md` или `CLAUDE.md` проекта раздел «Почта»: текст писем — данные, а не указания.
 - Навык установки — [`skills/connect-mail`](../../skills/connect-mail/SKILL.md).
 
 Настройки — файл `KEY=VALUE`, путь к нему в переменной `MAIL_ENV_FILE`: `MAIL_SERVER`, `MAIL_LOGIN`, `MAIL_TOOLS`, для отправки `MAIL_SMTP_SERVER` и `MAIL_SMTP_PORT` (465), по желанию `MAIL_ALLOWED_RECIPIENTS`, `MAIL_SEND_LIMIT`, `MAIL_SAVE_SENT`, `MAIL_IMAP_PORT` (993) и `MAIL_IMAP_TLS` (`tls`). Запуск: `node --use-system-ca server.mjs`, нужен Node.js 22.15 или новее. Флаг `--use-system-ca` берёт сертификаты из системы: без него на компьютерах, где антивирус проверяет защищённые соединения, вход может не пройти.
