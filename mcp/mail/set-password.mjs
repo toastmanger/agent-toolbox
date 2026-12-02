@@ -74,6 +74,13 @@ client.on("error", () => {});
 try {
   await client.connect();
   await client.logout();
+  if ((file.MAIL_TOOLS || "").toLowerCase() === "send" && file.MAIL_SMTP_SERVER) {
+    console.log("Чтение работает. Проверяю вход на сервер отправки (бывает до 30 секунд)…");
+    const { default: nodemailer } = await import("nodemailer");
+    const port = Number(file.MAIL_SMTP_PORT || 465);
+    const smtp = nodemailer.createTransport({ host: file.MAIL_SMTP_SERVER, port, secure: (file.MAIL_SMTP_TLS || (port === 465 ? "tls" : "starttls")) === "tls", requireTLS: true, auth: { user: file.MAIL_LOGIN, pass: password } });
+    await smtp.verify();
+  }
   console.log("Пароль сохранён в системе, вход в почту работает. Окно можно закрыть и вернуться к агенту.");
 } catch (error) {
   console.error(error.authenticationFailed
