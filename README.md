@@ -23,8 +23,9 @@
 | [Уроки](skills/lessons) | сам замечает ваши поправки и записывает их туда, где они сработают в следующий раз | навык |
 | [Картинка и видео](skills/picture-video) | ведёт от задумки до картинки и видео на 5 секунд: расспрашивает, делает одну картинку, правит по одному, оживляет готовый кадр | навык |
 | [Почта](mcp/mail) | читает, ищет, раскладывает письма, готовит черновики и отправляет только с вашего подтверждения | MCP-сервер и навык |
+| [Telegram](skills/connect-telegram) | читает ваши каналы, чаты и «Избранное», а если разрешите — отправляет сообщения | навык |
 
-Агенту, которого прислали сюда фразой (если репозиторий уже скачан в `agent-toolbox` в домашней папке — сначала `git pull` в нём): «заведи основного агента» — выполни [skills/start-agent](skills/start-agent/SKILL.md); «подключи почту» — [skills/connect-mail](skills/connect-mail/SKILL.md); «сделай картинку», «открытку», «видео из фото» — [skills/picture-video](skills/picture-video/SKILL.md).
+Агенту, которого прислали сюда фразой (если репозиторий уже скачан в `agent-toolbox` в домашней папке — сначала `git pull` в нём): «заведи основного агента» — выполни [skills/start-agent](skills/start-agent/SKILL.md); «подключи почту» — [skills/connect-mail](skills/connect-mail/SKILL.md); «подключи Telegram», «разрешаю отправлять сообщения», «отключи Telegram» — [skills/connect-telegram](skills/connect-telegram/SKILL.md); «сделай картинку», «открытку», «видео из фото» — [skills/picture-video](skills/picture-video/SKILL.md).
 
 ## Как поставить
 
