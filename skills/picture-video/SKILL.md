@@ -94,4 +94,4 @@ The attached card comes alive. Snowflakes drift down slowly across the whole fra
 
 ---
 
-*Serge Shima — [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) (CC BY 4.0). Правила описаний частично пересказаны по этому набору: глагол в начале, «что нужно, а не чего не нужно», текст в кавычках, «правь, а не делай заново», список Preserve, одно движение камеры, 5 секунд на действие. Там же — подробные правила под каждую модель картинок и видео.*
+*Serge Shima — [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru)). Правила описаний частично пересказаны по этому набору: глагол в начале, «что нужно, а не чего не нужно», текст в кавычках, «правь, а не делай заново», список Preserve, одно движение камеры, 5 секунд на действие. Там же — подробные правила под каждую модель картинок и видео.*

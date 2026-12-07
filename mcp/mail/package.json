@@ -2,7 +2,7 @@
   "name": "agent-toolbox-mail",
   "version": "1.0.0",
   "private": true,
-  "description": "Small IMAP MCP server for AI agents: read, search, sort into folders, save drafts. No sending.",
+  "description": "Small IMAP MCP server for AI agents: read, search, sort into folders, save drafts; sending only when enabled (MAIL_TOOLS=send).",
   "type": "module",
   "license": "MIT",
   "engines": {

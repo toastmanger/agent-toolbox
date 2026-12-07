@@ -30,4 +30,4 @@ video-1.mp4                        видео, если агент делал е
 
 ## Откуда правила
 
-Serge Shima — [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) (лицензия CC BY 4.0). Правила описаний частично пересказаны по этому набору. Там подробные правила под каждую модель картинок и видео — для тех, кто хочет глубже.
+Serge Shima — [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) (лицензия [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ru)). Правила описаний частично пересказаны по этому набору. Там подробные правила под каждую модель картинок и видео — для тех, кто хочет глубже.
